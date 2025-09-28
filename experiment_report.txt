@@ -1,0 +1,2327 @@
+MLP Letter Classification Experiment
+Classes: A, B, C, D, E, F, a, b, c, d, e, f
+Training set size: 156
+Hidden units: 20
+Learning rate: 0.4
+Epochs (max): 800
+Augment copies per prototype: 12
+Augment noise: 6.00%
+
+
+Training log (epoch, errors, surrogate_loss_sum):
+Epoch    1  errors: 146  surrogate_loss_sum: 139.244159
+Epoch    2  errors: 143  surrogate_loss_sum: 143.000000
+Epoch    3  errors: 143  surrogate_loss_sum: 143.000000
+Epoch    4  errors: 143  surrogate_loss_sum: 143.000000
+Epoch    5  errors: 143  surrogate_loss_sum: 143.000000
+Epoch    6  errors: 143  surrogate_loss_sum: 143.000000
+Epoch    7  errors: 143  surrogate_loss_sum: 143.000000
+Epoch    8  errors: 143  surrogate_loss_sum: 143.000000
+Epoch    9  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   10  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   11  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   12  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   13  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   14  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   15  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   16  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   17  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   18  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   19  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   20  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   21  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   22  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   23  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   24  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   25  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   26  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   27  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   28  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   29  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   30  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   31  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   32  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   33  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   34  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   35  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   36  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   37  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   38  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   39  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   40  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   41  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   42  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   43  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   44  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   45  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   46  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   47  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   48  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   49  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   50  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   51  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   52  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   53  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   54  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   55  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   56  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   57  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   58  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   59  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   60  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   61  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   62  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   63  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   64  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   65  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   66  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   67  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   68  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   69  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   70  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   71  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   72  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   73  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   74  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   75  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   76  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   77  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   78  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   79  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   80  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   81  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   82  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   83  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   84  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   85  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   86  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   87  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   88  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   89  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   90  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   91  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   92  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   93  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   94  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   95  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   96  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   97  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   98  errors: 143  surrogate_loss_sum: 143.000000
+Epoch   99  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  100  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  101  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  102  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  103  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  104  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  105  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  106  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  107  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  108  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  109  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  110  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  111  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  112  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  113  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  114  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  115  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  116  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  117  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  118  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  119  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  120  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  121  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  122  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  123  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  124  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  125  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  126  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  127  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  128  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  129  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  130  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  131  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  132  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  133  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  134  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  135  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  136  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  137  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  138  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  139  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  140  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  141  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  142  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  143  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  144  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  145  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  146  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  147  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  148  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  149  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  150  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  151  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  152  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  153  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  154  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  155  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  156  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  157  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  158  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  159  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  160  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  161  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  162  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  163  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  164  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  165  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  166  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  167  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  168  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  169  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  170  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  171  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  172  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  173  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  174  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  175  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  176  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  177  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  178  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  179  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  180  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  181  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  182  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  183  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  184  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  185  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  186  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  187  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  188  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  189  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  190  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  191  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  192  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  193  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  194  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  195  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  196  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  197  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  198  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  199  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  200  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  201  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  202  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  203  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  204  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  205  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  206  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  207  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  208  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  209  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  210  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  211  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  212  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  213  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  214  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  215  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  216  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  217  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  218  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  219  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  220  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  221  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  222  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  223  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  224  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  225  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  226  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  227  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  228  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  229  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  230  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  231  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  232  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  233  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  234  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  235  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  236  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  237  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  238  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  239  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  240  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  241  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  242  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  243  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  244  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  245  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  246  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  247  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  248  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  249  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  250  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  251  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  252  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  253  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  254  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  255  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  256  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  257  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  258  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  259  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  260  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  261  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  262  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  263  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  264  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  265  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  266  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  267  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  268  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  269  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  270  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  271  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  272  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  273  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  274  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  275  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  276  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  277  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  278  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  279  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  280  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  281  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  282  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  283  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  284  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  285  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  286  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  287  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  288  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  289  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  290  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  291  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  292  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  293  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  294  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  295  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  296  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  297  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  298  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  299  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  300  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  301  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  302  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  303  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  304  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  305  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  306  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  307  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  308  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  309  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  310  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  311  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  312  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  313  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  314  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  315  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  316  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  317  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  318  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  319  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  320  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  321  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  322  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  323  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  324  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  325  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  326  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  327  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  328  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  329  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  330  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  331  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  332  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  333  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  334  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  335  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  336  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  337  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  338  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  339  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  340  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  341  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  342  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  343  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  344  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  345  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  346  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  347  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  348  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  349  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  350  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  351  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  352  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  353  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  354  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  355  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  356  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  357  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  358  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  359  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  360  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  361  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  362  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  363  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  364  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  365  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  366  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  367  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  368  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  369  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  370  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  371  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  372  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  373  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  374  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  375  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  376  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  377  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  378  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  379  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  380  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  381  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  382  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  383  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  384  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  385  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  386  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  387  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  388  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  389  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  390  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  391  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  392  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  393  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  394  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  395  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  396  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  397  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  398  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  399  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  400  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  401  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  402  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  403  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  404  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  405  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  406  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  407  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  408  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  409  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  410  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  411  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  412  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  413  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  414  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  415  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  416  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  417  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  418  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  419  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  420  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  421  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  422  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  423  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  424  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  425  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  426  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  427  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  428  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  429  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  430  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  431  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  432  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  433  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  434  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  435  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  436  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  437  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  438  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  439  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  440  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  441  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  442  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  443  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  444  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  445  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  446  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  447  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  448  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  449  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  450  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  451  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  452  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  453  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  454  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  455  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  456  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  457  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  458  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  459  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  460  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  461  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  462  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  463  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  464  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  465  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  466  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  467  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  468  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  469  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  470  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  471  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  472  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  473  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  474  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  475  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  476  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  477  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  478  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  479  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  480  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  481  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  482  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  483  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  484  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  485  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  486  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  487  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  488  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  489  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  490  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  491  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  492  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  493  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  494  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  495  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  496  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  497  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  498  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  499  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  500  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  501  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  502  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  503  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  504  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  505  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  506  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  507  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  508  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  509  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  510  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  511  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  512  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  513  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  514  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  515  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  516  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  517  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  518  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  519  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  520  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  521  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  522  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  523  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  524  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  525  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  526  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  527  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  528  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  529  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  530  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  531  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  532  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  533  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  534  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  535  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  536  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  537  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  538  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  539  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  540  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  541  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  542  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  543  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  544  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  545  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  546  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  547  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  548  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  549  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  550  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  551  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  552  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  553  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  554  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  555  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  556  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  557  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  558  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  559  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  560  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  561  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  562  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  563  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  564  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  565  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  566  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  567  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  568  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  569  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  570  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  571  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  572  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  573  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  574  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  575  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  576  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  577  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  578  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  579  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  580  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  581  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  582  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  583  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  584  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  585  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  586  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  587  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  588  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  589  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  590  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  591  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  592  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  593  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  594  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  595  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  596  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  597  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  598  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  599  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  600  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  601  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  602  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  603  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  604  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  605  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  606  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  607  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  608  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  609  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  610  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  611  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  612  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  613  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  614  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  615  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  616  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  617  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  618  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  619  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  620  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  621  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  622  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  623  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  624  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  625  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  626  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  627  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  628  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  629  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  630  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  631  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  632  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  633  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  634  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  635  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  636  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  637  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  638  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  639  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  640  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  641  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  642  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  643  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  644  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  645  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  646  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  647  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  648  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  649  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  650  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  651  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  652  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  653  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  654  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  655  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  656  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  657  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  658  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  659  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  660  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  661  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  662  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  663  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  664  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  665  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  666  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  667  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  668  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  669  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  670  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  671  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  672  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  673  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  674  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  675  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  676  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  677  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  678  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  679  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  680  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  681  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  682  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  683  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  684  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  685  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  686  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  687  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  688  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  689  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  690  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  691  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  692  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  693  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  694  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  695  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  696  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  697  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  698  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  699  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  700  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  701  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  702  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  703  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  704  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  705  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  706  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  707  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  708  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  709  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  710  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  711  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  712  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  713  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  714  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  715  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  716  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  717  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  718  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  719  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  720  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  721  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  722  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  723  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  724  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  725  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  726  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  727  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  728  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  729  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  730  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  731  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  732  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  733  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  734  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  735  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  736  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  737  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  738  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  739  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  740  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  741  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  742  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  743  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  744  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  745  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  746  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  747  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  748  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  749  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  750  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  751  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  752  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  753  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  754  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  755  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  756  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  757  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  758  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  759  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  760  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  761  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  762  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  763  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  764  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  765  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  766  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  767  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  768  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  769  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  770  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  771  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  772  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  773  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  774  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  775  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  776  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  777  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  778  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  779  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  780  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  781  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  782  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  783  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  784  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  785  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  786  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  787  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  788  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  789  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  790  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  791  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  792  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  793  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  794  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  795  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  796  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  797  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  798  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  799  errors: 143  surrogate_loss_sum: 143.000000
+Epoch  800  errors: 143  surrogate_loss_sum: 143.000000
+
+=== Clean prototype evaluation ===
+Accuracy on clean prototypes: 8.33%
+Confusion matrix (rows=true, cols=pred):
+       A    B    C    D    E    F    a    b    c    d    e    f
+  A    0    0    0    0    0    0    0    0    1    0    0    0
+  B    0    0    0    0    0    0    0    0    1    0    0    0
+  C    0    0    0    0    0    0    0    0    1    0    0    0
+  D    0    0    0    0    0    0    0    0    1    0    0    0
+  E    0    0    0    0    0    0    0    0    1    0    0    0
+  F    0    0    0    0    0    0    0    0    1    0    0    0
+  a    0    0    0    0    0    0    0    0    1    0    0    0
+  b    0    0    0    0    0    0    0    0    1    0    0    0
+  c    0    0    0    0    0    0    0    0    1    0    0    0
+  d    0    0    0    0    0    0    0    0    1    0    0    0
+  e    0    0    0    0    0    0    0    0    1    0    0    0
+  f    0    0    0    0    0    0    0    0    1    0    0    0
+Per-class accuracy (class, total_samples, correct, accuracy):
+ A   1   0  0.00%
+ B   1   0  0.00%
+ C   1   0  0.00%
+ D   1   0  0.00%
+ E   1   0  0.00%
+ F   1   0  0.00%
+ a   1   0  0.00%
+ b   1   0  0.00%
+ c   1   1  100.00%
+ d   1   0  0.00%
+ e   1   0  0.00%
+ f   1   0  0.00%
+
+Top confusion pairs (count, true->pred):
+  1  A -> c
+  1  B -> c
+  1  C -> c
+  1  D -> c
+  1  E -> c
+  1  F -> c
+
+Misclassified examples on clean prototypes (show up to 12):
+Example #1: True=A Pred=c Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+#...#
+#...#
+#####
+#...#
+#...#
+#...#
+
+Example #2: True=B Pred=c Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+####.
+#...#
+#...#
+####.
+#...#
+#...#
+####.
+
+Example #3: True=C Pred=c Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.####
+#....
+#....
+#....
+#....
+#....
+.####
+
+Example #4: True=D Pred=c Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+####.
+#...#
+#...#
+#...#
+#...#
+#...#
+####.
+
+Example #5: True=E Pred=c Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+#####
+#....
+#....
+####.
+#....
+#....
+#####
+
+Example #6: True=F Pred=c Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+#####
+#....
+#....
+####.
+#....
+#....
+#....
+
+Example #7: True=a Pred=c Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.....
+.###.
+....#
+.####
+#...#
+#...#
+.####
+
+Example #8: True=b Pred=c Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+#....
+#....
+#.##.
+##..#
+#...#
+#...#
+####.
+
+Example #9: True=d Pred=c Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+....#
+....#
+.##.#
+#..##
+#...#
+#...#
+.####
+
+Example #10: True=e Pred=c Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.....
+.###.
+#...#
+#####
+#....
+#....
+.###.
+
+Example #11: True=f Pred=c Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+..##.
+.#..#
+.#...
+####.
+.#...
+.#...
+.#...
+
+
+=== Noise level: 0% ===
+Test samples per class: 120
+Overall accuracy: 8.33%
+Confusion matrix (rows=true, cols=pred):
+       A    B    C    D    E    F    a    b    c    d    e    f
+  A    0    0    0    0    0    0    0    0  120    0    0    0
+  B    0    0    0    0    0    0    0    0  120    0    0    0
+  C    0    0    0    0    0    0    0    0  120    0    0    0
+  D    0    0    0    0    0    0    0    0  120    0    0    0
+  E    0    0    0    0    0    0    0    0  120    0    0    0
+  F    0    0    0    0    0    0    0    0  120    0    0    0
+  a    0    0    0    0    0    0    0    0  120    0    0    0
+  b    0    0    0    0    0    0    0    0  120    0    0    0
+  c    0    0    0    0    0    0    0    0  120    0    0    0
+  d    0    0    0    0    0    0    0    0  120    0    0    0
+  e    0    0    0    0    0    0    0    0  120    0    0    0
+  f    0    0    0    0    0    0    0    0  120    0    0    0
+Per-class summary (class, total, correct, accuracy):
+ A  120    0  0.00%
+ B  120    0  0.00%
+ C  120    0  0.00%
+ D  120    0  0.00%
+ E  120    0  0.00%
+ F  120    0  0.00%
+ a  120    0  0.00%
+ b  120    0  0.00%
+ c  120  120  100.00%
+ d  120    0  0.00%
+ e  120    0  0.00%
+ f  120    0  0.00%
+
+Top confusion pairs (count, true->pred):
+  120  A -> c
+  120  B -> c
+  120  C -> c
+  120  D -> c
+  120  E -> c
+  120  F -> c
+  120  a -> c
+  120  b -> c
+  120  d -> c
+  120  e -> c
+
+Up to 12 misclassified examples:
+Example #1: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+#...#
+#...#
+#####
+#...#
+#...#
+#...#
+
+Example #2: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+#...#
+#...#
+#####
+#...#
+#...#
+#...#
+
+Example #3: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+#...#
+#...#
+#####
+#...#
+#...#
+#...#
+
+Example #4: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+#...#
+#...#
+#####
+#...#
+#...#
+#...#
+
+Example #5: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+#...#
+#...#
+#####
+#...#
+#...#
+#...#
+
+Example #6: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+#...#
+#...#
+#####
+#...#
+#...#
+#...#
+
+Example #7: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+#...#
+#...#
+#####
+#...#
+#...#
+#...#
+
+Example #8: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+#...#
+#...#
+#####
+#...#
+#...#
+#...#
+
+Example #9: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+#...#
+#...#
+#####
+#...#
+#...#
+#...#
+
+Example #10: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+#...#
+#...#
+#####
+#...#
+#...#
+#...#
+
+Example #11: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+#...#
+#...#
+#####
+#...#
+#...#
+#...#
+
+Example #12: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+#...#
+#...#
+#####
+#...#
+#...#
+#...#
+
+
+Some correctly classified examples (up to 8):
+Example #1: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.....
+.###.
+#...#
+#....
+#....
+#...#
+.###.
+
+Example #2: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.....
+.###.
+#...#
+#....
+#....
+#...#
+.###.
+
+Example #3: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.....
+.###.
+#...#
+#....
+#....
+#...#
+.###.
+
+Example #4: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.....
+.###.
+#...#
+#....
+#....
+#...#
+.###.
+
+Example #5: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.....
+.###.
+#...#
+#....
+#....
+#...#
+.###.
+
+Example #6: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.....
+.###.
+#...#
+#....
+#....
+#...#
+.###.
+
+Example #7: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.....
+.###.
+#...#
+#....
+#....
+#...#
+.###.
+
+Example #8: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.....
+.###.
+#...#
+#....
+#....
+#...#
+.###.
+
+
+
+
+=== Noise level: 5% ===
+Test samples per class: 120
+Overall accuracy: 8.33%
+Confusion matrix (rows=true, cols=pred):
+       A    B    C    D    E    F    a    b    c    d    e    f
+  A    0    0    0    0    0    0    0    0  120    0    0    0
+  B    0    0    0    0    0    0    0    0  120    0    0    0
+  C    0    0    0    0    0    0    0    0  120    0    0    0
+  D    0    0    0    0    0    0    0    0  120    0    0    0
+  E    0    0    0    0    0    0    0    0  120    0    0    0
+  F    0    0    0    0    0    0    0    0  120    0    0    0
+  a    0    0    0    0    0    0    0    0  120    0    0    0
+  b    0    0    0    0    0    0    0    0  120    0    0    0
+  c    0    0    0    0    0    0    0    0  120    0    0    0
+  d    0    0    0    0    0    0    0    0  120    0    0    0
+  e    0    0    0    0    0    0    0    0  120    0    0    0
+  f    0    0    0    0    0    0    0    0  120    0    0    0
+Per-class summary (class, total, correct, accuracy):
+ A  120    0  0.00%
+ B  120    0  0.00%
+ C  120    0  0.00%
+ D  120    0  0.00%
+ E  120    0  0.00%
+ F  120    0  0.00%
+ a  120    0  0.00%
+ b  120    0  0.00%
+ c  120  120  100.00%
+ d  120    0  0.00%
+ e  120    0  0.00%
+ f  120    0  0.00%
+
+Top confusion pairs (count, true->pred):
+  120  A -> c
+  120  B -> c
+  120  C -> c
+  120  D -> c
+  120  E -> c
+  120  F -> c
+  120  a -> c
+  120  b -> c
+  120  d -> c
+  120  e -> c
+
+Up to 12 misclassified examples:
+Example #1: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+#...#
+#..##
+#####
+#...#
+#...#
+#...#
+
+Example #2: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+#...#
+....#
+#####
+#...#
+#...#
+#...#
+
+Example #3: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+#...#
+#...#
+#####
+#...#
+#...#
+#...#
+
+Example #4: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+....#
+##..#
+#####
+#...#
+#...#
+#...#
+
+Example #5: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+#...#
+#...#
+#####
+#...#
+....#
+#...#
+
+Example #6: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+#...#
+....#
+#####
+#...#
+#...#
+#...#
+
+Example #7: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+####.
+#...#
+#...#
+#####
+....#
+#...#
+#...#
+
+Example #8: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+####.
+#...#
+#...#
+#####
+#...#
+#..##
+#...#
+
+Example #9: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.##.#
+#...#
+#..##
+#####
+....#
+#...#
+#....
+
+Example #10: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+##..#
+#...#
+#.###
+#...#
+#...#
+#...#
+
+Example #11: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+#...#
+#....
+#####
+#...#
+#...#
+#...#
+
+Example #12: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+#...#
+#...#
+#####
+#...#
+#...#
+....#
+
+
+Some correctly classified examples (up to 8):
+Example #1: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.....
+.###.
+#...#
+#....
+#....
+#...#
+.###.
+
+Example #2: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.#...
+.##..
+#...#
+#....
+#....
+#...#
+.###.
+
+Example #3: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.....
+.###.
+#...#
+#....
+#....
+#...#
+.###.
+
+Example #4: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.....
+.###.
+#...#
+#....
+#....
+#....
+.##..
+
+Example #5: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.....
+.###.
+#...#
+#....
+.....
+#...#
+.###.
+
+Example #6: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.....
+.###.
+#..#.
+#....
+#...#
+#...#
+.###.
+
+Example #7: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.....
+.###.
+....#
+#....
+#....
+#...#
+.###.
+
+Example #8: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.....
+.###.
+#...#
+#....
+#....
+#...#
+.###.
+
+
+
+
+=== Noise level: 10% ===
+Test samples per class: 120
+Overall accuracy: 8.33%
+Confusion matrix (rows=true, cols=pred):
+       A    B    C    D    E    F    a    b    c    d    e    f
+  A    0    0    0    0    0    0    0    0  120    0    0    0
+  B    0    0    0    0    0    0    0    0  120    0    0    0
+  C    0    0    0    0    0    0    0    0  120    0    0    0
+  D    0    0    0    0    0    0    0    0  120    0    0    0
+  E    0    0    0    0    0    0    0    0  120    0    0    0
+  F    0    0    0    0    0    0    0    0  120    0    0    0
+  a    0    0    0    0    0    0    0    0  120    0    0    0
+  b    0    0    0    0    0    0    0    0  120    0    0    0
+  c    0    0    0    0    0    0    0    0  120    0    0    0
+  d    0    0    0    0    0    0    0    0  120    0    0    0
+  e    0    0    0    0    0    0    0    0  120    0    0    0
+  f    0    0    0    0    0    0    0    0  120    0    0    0
+Per-class summary (class, total, correct, accuracy):
+ A  120    0  0.00%
+ B  120    0  0.00%
+ C  120    0  0.00%
+ D  120    0  0.00%
+ E  120    0  0.00%
+ F  120    0  0.00%
+ a  120    0  0.00%
+ b  120    0  0.00%
+ c  120  120  100.00%
+ d  120    0  0.00%
+ e  120    0  0.00%
+ f  120    0  0.00%
+
+Top confusion pairs (count, true->pred):
+  120  A -> c
+  120  B -> c
+  120  C -> c
+  120  D -> c
+  120  E -> c
+  120  F -> c
+  120  a -> c
+  120  b -> c
+  120  d -> c
+  120  e -> c
+
+Up to 12 misclassified examples:
+Example #1: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+#...#
+#...#
+#####
+#...#
+#...#
+#.#.#
+
+Example #2: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+#...#
+#.#.#
+##.##
+#...#
+#....
+#...#
+
+Example #3: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+#...#
+#...#
+###.#
+##..#
+#...#
+#...#
+
+Example #4: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+#.#.#
+...##
+#####
+#...#
+...##
+#...#
+
+Example #5: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+#...#
+#...#
+#.###
+#.#.#
+#.#..
+#...#
+
+Example #6: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+#...#
+#...#
+.####
+#...#
+#...#
+#....
+
+Example #7: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+#...#
+#...#
+####.
+#.#.#
+....#
+#...#
+
+Example #8: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+#...#
+#...#
+#####
+#...#
+#.#.#
+#...#
+
+Example #9: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+#.###
+#....
+####.
+#...#
+#...#
+#...#
+
+Example #10: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+#..##
+##..#
+##.#.
+#...#
+.....
+....#
+
+Example #11: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+#...#
+#...#
+#####
+#...#
+#...#
+#...#
+
+Example #12: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+##...
+#...#
+##.##
+#..##
+##..#
+#..##
+
+
+Some correctly classified examples (up to 8):
+Example #1: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.....
+.###.
+#...#
+#....
+#....
+#...#
+.###.
+
+Example #2: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.....
+.###.
+#...#
+#....
+.....
+#..##
+.#.#.
+
+Example #3: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.....
+.####
+....#
+#....
+#....
+#...#
+.###.
+
+Example #4: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.....
+.###.
+##..#
+##...
+..#.#
+#...#
+.###.
+
+Example #5: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.....
+.###.
+#...#
+#....
+#....
+#...#
+..#..
+
+Example #6: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.....
+.##..
+#...#
+#...#
+#.#..
+#..##
+###..
+
+Example #7: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.....
+.###.
+#...#
+##...
+#....
+#...#
+###..
+
+Example #8: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.....
+.###.
+#....
+##...
+#....
+#...#
+..##.
+
+
+
+
+=== Noise level: 15% ===
+Test samples per class: 120
+Overall accuracy: 8.33%
+Confusion matrix (rows=true, cols=pred):
+       A    B    C    D    E    F    a    b    c    d    e    f
+  A    0    0    0    0    0    0    0    0  120    0    0    0
+  B    0    0    0    0    0    0    0    0  120    0    0    0
+  C    0    0    0    0    0    0    0    0  120    0    0    0
+  D    0    0    0    0    0    0    0    0  120    0    0    0
+  E    0    0    0    0    0    0    0    0  120    0    0    0
+  F    0    0    0    0    0    0    0    0  120    0    0    0
+  a    0    0    0    0    0    0    0    0  120    0    0    0
+  b    0    0    0    0    0    0    0    0  120    0    0    0
+  c    0    0    0    0    0    0    0    0  120    0    0    0
+  d    0    0    0    0    0    0    0    0  120    0    0    0
+  e    0    0    0    0    0    0    0    0  120    0    0    0
+  f    0    0    0    0    0    0    0    0  120    0    0    0
+Per-class summary (class, total, correct, accuracy):
+ A  120    0  0.00%
+ B  120    0  0.00%
+ C  120    0  0.00%
+ D  120    0  0.00%
+ E  120    0  0.00%
+ F  120    0  0.00%
+ a  120    0  0.00%
+ b  120    0  0.00%
+ c  120  120  100.00%
+ d  120    0  0.00%
+ e  120    0  0.00%
+ f  120    0  0.00%
+
+Top confusion pairs (count, true->pred):
+  120  A -> c
+  120  B -> c
+  120  C -> c
+  120  D -> c
+  120  E -> c
+  120  F -> c
+  120  a -> c
+  120  b -> c
+  120  d -> c
+  120  e -> c
+
+Up to 12 misclassified examples:
+Example #1: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.#.#.
+#....
+#.#.#
+##.#.
+##...
+#.#.#
+#...#
+
+Example #2: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.#..#
+#..#.
+##...
+###.#
+#....
+#...#
+#....
+
+Example #3: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+.....
+#.#.#
+#####
+##..#
+#...#
+#..##
+
+Example #4: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.#.#.
+...##
+#.#.#
+#.###
+....#
+.#..#
+#..##
+
+Example #5: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+#...#
+#...#
+##.#.
+#.###
+#...#
+#...#
+
+Example #6: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+.#..#
+##...
+#####
+#...#
+##.##
+#...#
+
+Example #7: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+##..#
+#...#
+#####
+#.#.#
+#.#.#
+#...#
+
+Example #8: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.#.#.
+#..##
+##..#
+#####
+#..##
+....#
+#...#
+
+Example #9: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+.....
+.....
+##..#
+#...#
+#...#
+....#
+
+Example #10: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.#.#.
+#...#
+#...#
+#####
+#....
+#.###
+##..#
+
+Example #11: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+#....
+#...#
+#####
+.#..#
+#..##
+#...#
+
+Example #12: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+#...#
+#.##.
+#.###
+#...#
+##.##
+....#
+
+
+Some correctly classified examples (up to 8):
+Example #1: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.#...
+.###.
+#.#.#
+..#..
+###..
+#...#
+.###.
+
+Example #2: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.##..
+.#.#.
+#....
+..#..
+#...#
+#...#
+.##..
+
+Example #3: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+#...#
+...#.
+#...#
+#....
+#....
+#..##
+..##.
+
+Example #4: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.....
+.#.#.
+#.#.#
+#....
+#....
+#.#.#
+.###.
+
+Example #5: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.#.##
+##.#.
+#....
+#....
+#....
+##..#
+.###.
+
+Example #6: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+...#.
+.###.
+....#
+#....
+#..#.
+#...#
+##.##
+
+Example #7: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.....
+.###.
+#...#
+#.#..
+#....
+#...#
+.#.#.
+
+Example #8: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+...#.
+..#..
+#.###
+.....
+#....
+##..#
+#.##.
+
+
+
+
+=== Noise level: 25% ===
+Test samples per class: 120
+Overall accuracy: 8.33%
+Confusion matrix (rows=true, cols=pred):
+       A    B    C    D    E    F    a    b    c    d    e    f
+  A    0    0    0    0    0    0    0    0  120    0    0    0
+  B    0    0    0    0    0    0    0    0  120    0    0    0
+  C    0    0    0    0    0    0    0    0  120    0    0    0
+  D    0    0    0    0    0    0    0    0  120    0    0    0
+  E    0    0    0    0    0    0    0    0  120    0    0    0
+  F    0    0    0    0    0    0    0    0  120    0    0    0
+  a    0    0    0    0    0    0    0    0  120    0    0    0
+  b    0    0    0    0    0    0    0    0  120    0    0    0
+  c    0    0    0    0    0    0    0    0  120    0    0    0
+  d    0    0    0    0    0    0    0    0  120    0    0    0
+  e    0    0    0    0    0    0    0    0  120    0    0    0
+  f    0    0    0    0    0    0    0    0  120    0    0    0
+Per-class summary (class, total, correct, accuracy):
+ A  120    0  0.00%
+ B  120    0  0.00%
+ C  120    0  0.00%
+ D  120    0  0.00%
+ E  120    0  0.00%
+ F  120    0  0.00%
+ a  120    0  0.00%
+ b  120    0  0.00%
+ c  120  120  100.00%
+ d  120    0  0.00%
+ e  120    0  0.00%
+ f  120    0  0.00%
+
+Top confusion pairs (count, true->pred):
+  120  A -> c
+  120  B -> c
+  120  C -> c
+  120  D -> c
+  120  E -> c
+  120  F -> c
+  120  a -> c
+  120  b -> c
+  120  d -> c
+  120  e -> c
+
+Up to 12 misclassified examples:
+Example #1: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.####
+..#..
+#..#.
+###.#
+#...#
+#.###
+....#
+
+Example #2: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+###..
+....#
+##..#
+#####
+.##.#
+.....
+#..##
+
+Example #3: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+...#.
+#...#
+#...#
+###..
+#...#
+##..#
+#...#
+
+Example #4: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+##.##
+#....
+....#
+##.##
+#.#.#
+#..##
+....#
+
+Example #5: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.##.#
+#...#
+#...#
+#####
+#...#
+#...#
+#....
+
+Example #6: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+#####
+#.#.#
+....#
+..###
+#...#
+....#
+##...
+
+Example #7: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+..##.
+##..#
+#....
+####.
+##..#
+#...#
+#...#
+
+Example #8: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.#...
+#....
+#.#..
+#####
+....#
+.#.##
+#...#
+
+Example #9: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.#.#.
+#...#
+###.#
+#####
+#..##
+#.#.#
+#....
+
+Example #10: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+#...#
+##..#
+###.#
+#...#
+#...#
+#...#
+
+Example #11: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.#...
+#...#
+#.#.#
+##.##
+#.#.#
+##...
+#.#.#
+
+Example #12: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+..#.#
+....#
+#.###
+#.##.
+##..#
+###..
+#..#.
+
+
+Some correctly classified examples (up to 8):
+Example #1: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.....
+.##..
+...##
+#.#.#
+#....
+##..#
+..##.
+
+Example #2: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+....#
+.###.
+#.#..
+#....
+##...
+#.#.#
+.###.
+
+Example #3: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+#..#.
+.###.
+#...#
+#.#..
+....#
+#.###
+.###.
+
+Example #4: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+..#..
+.##..
+#.#.#
+#.###
+.####
+#.#.#
+###..
+
+Example #5: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+...##
+..##.
+#....
+#....
+#.#.#
+#.#.#
+.###.
+
+Example #6: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.....
+..##.
+#...#
+#.###
+.#...
+#...#
+.####
+
+Example #7: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+..#..
+#.##.
+..###
+#....
+.##..
+###..
+.####
+
+Example #8: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+#....
+.####
+#...#
+.####
+#..#.
+##..#
+.#.#.
+
+
+
+
+=== Noise level: 35% ===
+Test samples per class: 120
+Overall accuracy: 8.33%
+Confusion matrix (rows=true, cols=pred):
+       A    B    C    D    E    F    a    b    c    d    e    f
+  A    0    0    0    0    0    0    0    0  120    0    0    0
+  B    0    0    0    0    0    0    0    0  120    0    0    0
+  C    0    0    0    0    0    0    0    0  120    0    0    0
+  D    0    0    0    0    0    0    0    0  120    0    0    0
+  E    0    0    0    0    0    0    0    0  120    0    0    0
+  F    0    0    0    0    0    0    0    0  120    0    0    0
+  a    0    0    0    0    0    0    0    0  120    0    0    0
+  b    0    0    0    0    0    0    0    0  120    0    0    0
+  c    0    0    0    0    0    0    0    0  120    0    0    0
+  d    0    0    0    0    0    0    0    0  120    0    0    0
+  e    0    0    0    0    0    0    0    0  120    0    0    0
+  f    0    0    0    0    0    0    0    0  120    0    0    0
+Per-class summary (class, total, correct, accuracy):
+ A  120    0  0.00%
+ B  120    0  0.00%
+ C  120    0  0.00%
+ D  120    0  0.00%
+ E  120    0  0.00%
+ F  120    0  0.00%
+ a  120    0  0.00%
+ b  120    0  0.00%
+ c  120  120  100.00%
+ d  120    0  0.00%
+ e  120    0  0.00%
+ f  120    0  0.00%
+
+Top confusion pairs (count, true->pred):
+  120  A -> c
+  120  B -> c
+  120  C -> c
+  120  D -> c
+  120  E -> c
+  120  F -> c
+  120  a -> c
+  120  b -> c
+  120  d -> c
+  120  e -> c
+
+Up to 12 misclassified examples:
+Example #1: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+..##.
+##..#
+#...#
+.####
+....#
+#....
+.#...
+
+Example #2: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.#.#.
+....#
+..###
+#.##.
+....#
+.##..
+#....
+
+Example #3: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+##..#
+#.#..
+#.##.
+.###.
+##..#
+##.#.
+##.#.
+
+Example #4: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.####
+....#
+##..#
+#..#.
+###.#
+.#.##
+...##
+
+Example #5: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+##.#.
+#..##
+.####
+##.#.
+.#.##
+#...#
+#####
+
+Example #6: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+#.#..
+.#..#
+#...#
+##..#
+.....
+##..#
+###.#
+
+Example #7: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+..##.
+#..#.
+##..#
+..###
+.####
+#...#
+##.##
+
+Example #8: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+#.##.
+.#.##
+....#
+#####
+#....
+.#.##
+..###
+
+Example #9: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+#..#.
+##...
+..###
+####.
+#...#
+#.###
+#.###
+
+Example #10: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.####
+....#
+...##
+..#.#
+..#..
+#....
+#..##
+
+Example #11: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+..##.
+#....
+##.##
+..##.
+..###
+.....
+#..##
+
+Example #12: True=A  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+#.##.
+....#
+#....
+##..#
+..##.
+#..#.
+##.##
+
+
+Some correctly classified examples (up to 8):
+Example #1: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+##.#.
+#.##.
+##..#
+#...#
+#..#.
+...##
+.####
+
+Example #2: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+.####
+#...#
+....#
+#..#.
+#.#.#
+..#..
+
+Example #3: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+...#.
+.##.#
+#..#.
+#..##
+.#..#
+#..#.
+.##.#
+
+Example #4: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+##...
+..##.
+#..#.
+#....
+##.#.
+#####
+.###.
+
+Example #5: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+.###.
+##.#.
+####.
+#.#..
+#.###
+#..#.
+.#...
+
+Example #6: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+#..#.
+.###.
+#..#.
+###..
+#....
+.#...
+..##.
+
+Example #7: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+...#.
+#.##.
+##...
+##...
+#....
+##.##
+####.
+
+Example #8: True=c  Pred=c  Scores=['-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '-0.000', '1.000', '-0.000', '-0.000', '-0.000']
+....#
+#.###
+##.##
+###..
+#..##
+#.#.#
+...#.
+
+
+
+
+=== Final summary ===
+Training completed. See above for per-noise detailed results.
